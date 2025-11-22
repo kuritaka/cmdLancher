@@ -1,0 +1,24 @@
+# -*- coding: UTF-8 -*-
+#################################################
+# This file is a setup script for py2exe.
+#################################################
+
+from distutils.core import setup
+import py2exe
+
+py2exe_options = {
+  "includes": ['cmigemo'],
+  "compressed": 1,
+  "optimize": 2,
+  "bundle_files": 1}
+
+
+setup(
+    options = {"py2exe": py2exe_options},
+    windows = [{
+                "script": "cmdLauncher.py",
+                "icon_resources": [(1, "L.ico")],
+                }],
+    zipfile = None,
+    )
+
