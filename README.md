@@ -15,6 +15,10 @@ You can easily access the software, file, folder you registerd.
   * python-cmigemo
 
 
+## Download windows exe file
+https://github.com/kuritaka/cmdLancher/releases
+
+
 ## Screenshots
 <img src="screenshots/cmdlauncher.png" alt="cmdLancher" width="400">
 
